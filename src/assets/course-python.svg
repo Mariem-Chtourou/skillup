@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" rx="16" fill="#101B3A"/>
+  <circle cx="330" cy="50" r="70" fill="#3B82F6" opacity="0.18"/>
+  <circle cx="70" cy="180" r="65" fill="#FACC15" opacity="0.14"/>
+  <rect x="52" y="48" width="124" height="124" rx="22" fill="#1D2D50" stroke="#3B82F6" stroke-width="2.5"/>
+  <path d="M90 88C90 74 102 68 116 68C130 68 138 76 138 90V104H98C90 104 90 110 90 110" stroke="#60A5FA" stroke-width="10" stroke-linecap="round"/>
+  <path d="M138 132C138 146 126 152 112 152C98 152 90 144 90 130V116H130C138 116 138 110 138 110" stroke="#FACC15" stroke-width="10" stroke-linecap="round"/>
+  <rect x="204" y="54" width="148" height="112" rx="14" fill="#1D2D50" stroke="#7566E8" stroke-width="2"/>
+  <text x="278" y="96" text-anchor="middle" fill="#EEEAFE" font-family="monospace" font-size="16" font-weight="700">def learn():</text>
+  <rect x="224" y="114" width="108" height="9" rx="4.5" fill="#60A5FA"/>
+  <rect x="224" y="132" width="84" height="9" rx="4.5" fill="#FACC15"/>
+</svg>

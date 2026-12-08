@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" fill="none">
+  <rect width="400" height="220" rx="16" fill="#101B3A"/>
+  <circle cx="320" cy="60" r="80" fill="#F59E0B" opacity="0.14"/>
+  <circle cx="90" cy="180" r="65" fill="#7566E8" opacity="0.2"/>
+  <rect x="50" y="42" width="130" height="136" rx="18" fill="#F59E0B"/>
+  <text x="115" y="134" text-anchor="middle" fill="#101B3A" font-family="Segoe UI, sans-serif" font-size="60" font-weight="900">JS</text>
+  <rect x="204" y="50" width="150" height="120" rx="14" fill="#1D2D50" stroke="#7566E8" stroke-width="2"/>
+  <rect x="222" y="70" width="90" height="9" rx="4.5" fill="#F59E0B"/>
+  <rect x="222" y="90" width="114" height="8" rx="4" fill="#EEEAFE" opacity="0.8"/>
+  <rect x="222" y="108" width="76" height="8" rx="4" fill="#7566E8"/>
+  <rect x="222" y="128" width="102" height="22" rx="6" fill="#7566E8" opacity="0.35"/>
+  <text x="273" y="143" text-anchor="middle" fill="#EEEAFE" font-family="monospace" font-size="11" font-weight="700">async / await</text>
+</svg>
