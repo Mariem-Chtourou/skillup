@@ -31,8 +31,8 @@ export function getDateKey(date) {
 
 export function getInitialProfile() {
   return {
-    nom: "Rayhan Hammi",
-    email: "rayhan.hammi@iit.ens.tn",
+    nom: "Mariem Chtourou",
+    email: "mariem.chtourou@iit.ens.tn",
     filiere: "3ème Licence GLSI",
     avatar: avatar5,
     weeklyGoalHours: 6,

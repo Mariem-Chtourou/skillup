@@ -428,7 +428,7 @@ print("Admis :", admis)  # ['Amira', 'Sarra']`,
 from pathlib import Path
 
 chemin = Path("progression.json")
-donnees = {"etudiant": "Rayhan", "xp": 140}
+donnees = {"etudiant": "Mariem", "xp": 140}
 chemin.write_text(json.dumps(donnees, indent=2), encoding="utf-8")`,
       },
     ],

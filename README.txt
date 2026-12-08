@@ -3,7 +3,7 @@ SKILLUP — PLATEFORME INTELLIGENTE D'APPRENTISSAGE
 Projet React.js (3ème Licence GLSI — IIT Sfax)
 ========================================================
 
-Auteur / Étudiante : Rayhan Hammi (à personnaliser selon le binôme)
+Auteur / Étudiante : Mariem Chtourou
 
 1. INSTALLATION DES DÉPENDANCES
 --------------------------------
